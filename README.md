@@ -195,6 +195,6 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0B,45:205A5E,100:080B0B&height=110&section=footer&animation=twinkling" width="100%" alt="Subtle animated teal footer wave" />
+<img src="./assets/developer-signal.svg" width="100%" alt="Custom animated developer signal network — Build, Debug, Iterate" />
 
 </div>
