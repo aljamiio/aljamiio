@@ -24,8 +24,8 @@
   <text x="120" y="190" fill="#8BD7D0" opacity=".45" filter="url(#glowText)" font-size="65" font-weight="750" letter-spacing="-2">Md. Jubayer Al Jami</text>
   <text x="120" y="190" fill="#F2F6F5" font-size="65" font-weight="750" letter-spacing="-2">Md. Jubayer Al Jami</text>
   <rect x="124" y="218" width="78" height="3" rx="1.5" fill="url(#teal)"/>
-  <text x="124" y="260" fill="#A5D8D3" font-size="23" font-weight="650" letter-spacing="1.4">ASPIRING SOFTWARE ENGINEER</text>
-  <text x="124" y="296" fill="#B6C7C5" font-size="17" letter-spacing=".7">CSE Student  /  Backend-focused Developer</text>
+  <text x="124" y="260" fill="#A5D8D3" font-size="20" font-weight="650" letter-spacing=".6">FULL-STACK DEVELOPER  |  BACKEND-FOCUSED SOFTWARE ENGINEER</text>
+  <text x="124" y="296" fill="#B6C7C5" font-size="17" letter-spacing=".7">FINAL-YEAR CSE STUDENT</text>
   <g transform="translate(124 328)">
     <rect width="145" height="30" rx="15" fill="#153638" stroke="#367A79" stroke-opacity=".75"/>
     <circle cx="16" cy="15" r="4" fill="#8AD9D1"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
