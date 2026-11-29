@@ -129,11 +129,6 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/lifetime.dark.svg" />
-  <img src="./assets/profile-cards/lifetime.light.svg" width="100%" alt="Contribution history across years" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/momentum.dark.svg" />
   <img src="./assets/profile-cards/momentum.light.svg" width="100%" alt="Contribution momentum over the past twelve months" />
 </picture>
@@ -164,15 +159,6 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 </picture>
 
 </div>
-
-## ◈ Open-Source Portfolio Map
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/portfolio.dark.svg" />
-  <img src="./assets/profile-cards/portfolio.light.svg" width="100%" alt="Timeline of public repositories and their development activity" />
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg" />
