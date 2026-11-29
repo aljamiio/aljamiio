@@ -29,6 +29,8 @@ I enjoy understanding how software works end to end — from a useful user inter
 - 🌱 Learning through hands-on practice, projects and iteration
 - 🎯 Goal: build software that is useful, maintainable and thoughtfully engineered
 
+<div align="center"><img src="./assets/idea-orbit.svg" width="100%" alt="Animated orbit representing ideas and continuous learning"/></div>
+
 ## ◈ Tech Stack
 
 <div align="center">
@@ -58,6 +60,8 @@ I enjoy understanding how software works end to end — from a useful user inter
 </div>
 
 *Your developer journey, represented as quests. Levels and progress are descriptive milestones, not automatically calculated scores.*
+
+<div align="center"><img src="./assets/mission-pulse.svg" width="100%" alt="Animated mission progress signal"/></div>
 
 ## ◈ Current Mission
 
@@ -101,6 +105,8 @@ An HCI-focused inclusive learning platform concept designed to support learners 
 **HCI** · **Figma** · **Accessibility** · **UI/UX**
 
 Explore [all repositories](https://github.com/aljamiio?tab=repositories) for coursework, experiments and ongoing work.
+
+<div align="center"><img src="./assets/code-network.svg" width="100%" alt="Animated connected code network"/></div>
 
 ## ◈ GitHub Analytics
 
