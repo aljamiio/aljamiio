@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48">
+<path d="M0 24H1200" stroke="#173A3B" stroke-width="1"/>
+<path d="M0 24H1200" stroke="#205A5E" stroke-width="2" stroke-dasharray="2 9"/>
+<rect x="0" y="21" width="110" height="6" rx="3" fill="#63C7BD" opacity=".85">
+<animate attributeName="x" values="-110;1200" dur="6s" repeatCount="indefinite"/>
+</rect>
+<rect x="0" y="21" width="110" height="6" rx="3" fill="#63C7BD" opacity=".25" filter="url(#blur)"/>
+<defs><filter id="blur"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<g fill="#63C7BD"><circle cx="300" cy="24" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="600" cy="24" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="900" cy="24" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle></g>
+</svg>
