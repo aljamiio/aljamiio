@@ -192,3 +192,9 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 *Thanks for visiting my profile — more commits, more learning, more building.*
 
 </div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0B,45:205A5E,100:080B0B&height=110&section=footer&animation=twinkling" width="100%" alt="Subtle animated teal footer wave" />
+
+</div>
