@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aljamiio/aljamiio/main/profile-banner-v2.svg?v=a6a3f63309d6" width="100%" alt="Md. Jubayer Al Jami — Full-Stack Developer | Backend-Focused Software Engineer" />
+<img src="https://raw.githubusercontent.com/aljamiio/aljamiio/main/profile-banner-v2.svg?v=5d4d5500ddf0" width="100%" alt="Md. Jubayer Al Jami — Full-Stack Web Developer | Backend-Focused Software Engineer | Final-Year CSE Student" />
 
 <br/>
 
