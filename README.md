@@ -4,12 +4,12 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Final-Year+CSE+Student;Full-Stack+Web+Developer;Learning+%7C+Building+%7C+Improving" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=327B7D&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Final-Year+CSE+Student;Full-Stack+Web+Developer;Learning+%7C+Building+%7C+Improving" alt="Animated introduction" />
 
 <br/>
 
-<a href="https://github.com/aljamiio"><img src="https://img.shields.io/badge/GitHub-aljamiio-0B1220?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://linkedin.com/in/md-jubayer-al-jami"><img src="https://img.shields.io/badge/LinkedIn-Connect-123B68?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/aljamiio"><img src="https://img.shields.io/badge/GitHub-aljamiio-080B0B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/md-jubayer-al-jami"><img src="https://img.shields.io/badge/LinkedIn-Connect-205A5E?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 **Building practical software. Learning deeply. Solving real problems.**
 
@@ -107,15 +107,15 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 <div align="center">
 
 <a href="https://github.com/aljamiio">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aljamiio&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=D6DEEB&icon_color=60A5FA&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aljamiio&show_icons=true&hide_border=true&bg_color=080B0B&title_color=327B7D&text_color=F0F4F4&icon_color=327B7D&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/aljamiio">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aljamiio&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=D6DEEB" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aljamiio&layout=compact&hide_border=true&bg_color=080B0B&title_color=327B7D&text_color=F0F4F4" alt="Top languages"/>
 </a>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=aljamiio&theme=transparent&hide_border=true&background=0B1220&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=D6DEEB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8996AA" alt="GitHub contribution streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=aljamiio&theme=transparent&hide_border=true&background=080B0B&ring=327B7D&fire=327B7D&currStreakLabel=327B7D&sideLabels=F0F4F4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAEAD" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -123,7 +123,7 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aljamiio&bg_color=0B1220&color=D6DEEB&line=60A5FA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aljamiio&bg_color=080B0B&color=F0F4F4&line=327B7D&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
 ### Contribution Snake
 
@@ -131,14 +131,23 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 
 </div>
 
+## ◈ Engineering Principles
+
+| Principle | How I approach it |
+|---|---|
+| Understand first | Clarify the problem before choosing a solution |
+| Keep it maintainable | Prefer readable, modular and well-structured code |
+| Validate assumptions | Test edge cases and verify behaviour |
+| Learn continuously | Improve through feedback, debugging and iteration |
+
 ## ◈ Developer Mindset
 
 > Understand the problem. Break it down. Build with purpose. Improve with every iteration.
 
 <div align="center">
 
-<a href="https://github.com/aljamiio?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-123B68?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://linkedin.com/in/md-jubayer-al-jami"><img src="https://img.shields.io/badge/Let's-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/aljamiio?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-205A5E?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/md-jubayer-al-jami"><img src="https://img.shields.io/badge/Let's-Connect-080B0B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <br/><br/>
 
