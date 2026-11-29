@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48">
+<rect width="1200" height="48" fill="#080B0B" opacity="0"/>
+<path d="M0 24H1200" stroke="#173A3B" stroke-width="1"/>
+<path d="M0 24H1200" stroke="#3B8D89" stroke-width="1.5" stroke-dasharray="3 16" opacity=".8">
+<animate attributeName="stroke-dashoffset" from="0" to="-190" dur="8s" repeatCount="indefinite"/>
+</path>
+<g transform="translate(600 24)">
+<ellipse rx="42" ry="12" fill="none" stroke="#205A5E" stroke-width="1.4"/>
+<ellipse rx="42" ry="12" fill="none" stroke="#63C7BD" stroke-width="1" transform="rotate(60)"/>
+<circle r="4" fill="#8BE0D5"><animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/></circle>
+<circle r="2.5" fill="#63C7BD"><animateMotion dur="4s" repeatCount="indefinite" path="M42 0A42 12 0 1 1 -42 0A42 12 0 1 1 42 0"/></circle>
+</g>
+<g fill="#397F7E"><circle cx="180" cy="24" r="2"/><circle cx="1020" cy="24" r="2"/></g>
+</svg>
