@@ -1,46 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-<title id="title">Md. Jubayer Al Jami — Animated Software Engineering Banner</title>
-<desc id="desc">Animated dark black and deep teal technology banner with subtle glowing scan lines, orbiting nodes and a pulsing code symbol. No portrait or photo.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">Md. Jubayer Al Jami — Personal Software Engineering Banner</title>
+<desc id="desc">Premium black and deep teal developer banner. Name and title on the left, a static GitHub profile portrait on the right, with restrained animated light accents and particles.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050909"/><stop offset=".58" stop-color="#080B0B"/><stop offset="1" stop-color="#101B1B"/></linearGradient>
-  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#6FA6A4" stroke-opacity=".055"/></pattern>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#205A5E" stop-opacity="0"/><stop offset=".5" stop-color="#53B7B2" stop-opacity=".95"/><stop offset="1" stop-color="#205A5E" stop-opacity="0"/></linearGradient>
-  <radialGradient id="aura"><stop offset="0" stop-color="#327B7D" stop-opacity=".28"/><stop offset="1" stop-color="#327B7D" stop-opacity="0"/></radialGradient>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050808"/><stop offset=".56" stop-color="#080D0D"/><stop offset="1" stop-color="#102324"/>
+  </linearGradient>
+  <linearGradient id="tealLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#205A5E" stop-opacity="0"/><stop offset=".48" stop-color="#66C7C0"/><stop offset="1" stop-color="#205A5E" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="portraitRing" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#79D1CA"/><stop offset=".5" stop-color="#205A5E"/><stop offset="1" stop-color="#0D292A"/>
+  </linearGradient>
+  <radialGradient id="rightGlow">
+    <stop offset="0" stop-color="#205A5E" stop-opacity=".42"/><stop offset="1" stop-color="#205A5E" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+    <path d="M42 0H0V42" fill="none" stroke="#8BBDB9" stroke-opacity=".045" stroke-width="1"/>
+  </pattern>
+  <clipPath id="portraitClip"><circle cx="1330" cy="202" r="112"/></clipPath>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
 </defs>
-<rect width="1600" height="420" fill="url(#bg)"/><rect width="1600" height="420" fill="url(#grid)"/>
-<circle cx="1370" cy="205" r="290" fill="url(#aura)"><animate attributeName="r" values="250;310;250" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="1370" cy="105" r="260" fill="#205A5E" opacity=".08"><animate attributeName="opacity" values=".04;.13;.04" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="1430" cy="360" r="210" fill="#327B7D" opacity=".05"><animate attributeName="opacity" values=".03;.09;.03" dur="6s" repeatCount="indefinite"/></circle>
-<path d="M1030 -20L1320 440M1170 -20L1460 440M1310 -20L1600 440" stroke="#327B7D" stroke-opacity=".10" stroke-width="2"/>
-<path d="M0 348H1600" stroke="url(#glow)" stroke-width="2">
-  <animate attributeName="stroke-dasharray" values="0 1600;700 900;0 1600" dur="5s" repeatCount="indefinite"/>
-  <animate attributeName="stroke-dashoffset" values="0;-1600" dur="5s" repeatCount="indefinite"/>
-</path>
-<rect x="100" y="91" width="5" height="230" rx="2.5" fill="#327B7D"><animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/></rect>
-<text x="139" y="163" fill="#F0F4F4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Md. Jubayer Al Jami</text>
-<text x="142" y="224" fill="#6FA6A4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="650" letter-spacing="1.2">Aspiring Software Engineer</text>
-<text x="142" y="270" fill="#C4D1D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" letter-spacing=".15">Final-Year CSE Student  •  Full-Stack Web Developer</text>
-<g transform="translate(1335 208)" fill="none" stroke="#327B7D" stroke-width="2.5" opacity=".78">
-  <path d="M-54 -42L-100 0L-54 42M54 -42L100 0L54 42M18 -66L-18 66"/>
-  <circle r="116" stroke-opacity=".18"/>
-  <circle r="143" stroke-opacity=".10" stroke-dasharray="4 11">
-    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="92" stroke-opacity=".18" stroke-dasharray="2 15">
-    <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="0" cy="-143" r="5" fill="#6FA6A4" stroke="none">
-    <animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="0" cy="-143" r="5" fill="none" stroke="#6FA6A4" stroke-width="1">
-    <animate attributeName="r" values="5;13;5" dur="2.4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
+
+<rect width="1600" height="420" fill="url(#background)"/>
+<rect width="1600" height="420" fill="url(#grid)"/>
+<ellipse cx="1320" cy="208" rx="330" ry="275" fill="url(#rightGlow)"/>
+<path d="M0 1H1600" stroke="#205A5E" stroke-opacity=".65"/>
+<path d="M0 419H1600" stroke="#205A5E" stroke-opacity=".45"/>
+
+<!-- restrained architectural lines -->
+<path d="M1010 0L1210 420M1110 0L1310 420M1510 0L1310 420" stroke="#4B8885" stroke-opacity=".10" stroke-width="1.2"/>
+<path d="M1040 70H1190M1470 350H1580" stroke="#6FA6A4" stroke-opacity=".22"/>
+
+<!-- left identity block -->
+<rect x="108" y="92" width="4" height="226" rx="2" fill="#327B7D"/>
+<rect x="108" y="92" width="4" height="226" rx="2" fill="#79D1CA" opacity=".55" filter="url(#softGlow)"/>
+<text x="145" y="157" fill="#F2F6F5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="-1.8">Md. Jubayer Al Jami</text>
+<text x="148" y="211" fill="#75B8B3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3.1">ASPIRING SOFTWARE ENGINEER</text>
+<text x="148" y="254" fill="#C2D0CE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" letter-spacing=".35">Final-Year CSE Student  ·  Full-Stack Web Developer</text>
+
+<!-- animated light sweep, kept away from portrait and text -->
+<rect x="145" y="278" width="680" height="2" rx="1" fill="#205A5E" opacity=".7"/>
+<rect x="145" y="277" width="190" height="3" rx="1.5" fill="url(#tealLine)">
+  <animate attributeName="x" values="145;635;145" dur="7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".25;1;.25" dur="7s" repeatCount="indefinite"/>
+</rect>
+<text x="148" y="321" fill="#718987" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3.2">BUILD WITH PURPOSE  /  LEARN CONTINUOUSLY</text>
+
+<!-- static profile portrait: only the surrounding accents animate -->
+<circle cx="1330" cy="202" r="137" fill="none" stroke="#205A5E" stroke-opacity=".24" stroke-width="1"/>
+<circle cx="1330" cy="202" r="126" fill="none" stroke="url(#portraitRing)" stroke-width="2.5"/>
+<circle cx="1330" cy="202" r="119" fill="none" stroke="#75B8B3" stroke-opacity=".22" stroke-width="1"/>
+<g clip-path="url(#portraitClip)">
+  <image x="1218" y="90" width="224" height="224" preserveAspectRatio="xMidYMid slice" xlink:href="https://github.com/aljamiio.png?size=512"/>
 </g>
-<g fill="#6FA6A4">
-  <circle cx="1050" cy="92" r="2"><animate attributeName="opacity" values=".15;.9;.15" dur="3.1s" repeatCount="indefinite"/></circle>
-  <circle cx="1510" cy="285" r="2.5"><animate attributeName="opacity" values=".9;.2;.9" dur="4s" repeatCount="indefinite"/></circle>
-  <circle cx="1190" cy="330" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="1330" cy="202" r="112" fill="none" stroke="#A1D8D2" stroke-opacity=".62" stroke-width="1.5"/>
+
+<!-- slow orbiting marker; portrait itself remains completely static -->
+<circle cx="1330" cy="65" r="4" fill="#8ED7D0">
+  <animateTransform attributeName="transform" type="rotate" from="0 1330 202" to="360 1330 202" dur="28s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1330" cy="65" r="8" fill="none" stroke="#6FB9B3" stroke-opacity=".6">
+  <animateTransform attributeName="transform" type="rotate" from="0 1330 202" to="360 1330 202" dur="28s" repeatCount="indefinite"/>
+  <animate attributeName="r" values="6;10;6" dur="3.8s" repeatCount="indefinite"/>
+</circle>
+
+<!-- subtle floating light particles -->
+<g fill="#83C8C2">
+  <circle cx="1060" cy="95" r="2"><animate attributeName="opacity" values=".15;.85;.15" dur="4.2s" repeatCount="indefinite"/></circle>
+  <circle cx="1515" cy="132" r="2.2"><animate attributeName="opacity" values=".8;.2;.8" dur="5.1s" repeatCount="indefinite"/></circle>
+  <circle cx="1490" cy="315" r="1.8"><animate attributeName="opacity" values=".2;.9;.2" dur="3.6s" repeatCount="indefinite"/></circle>
+  <circle cx="1160" cy="345" r="1.7"><animate attributeName="opacity" values=".75;.15;.75" dur="4.8s" repeatCount="indefinite"/></circle>
 </g>
-<text x="142" y="356" fill="#829392" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">SOFTWARE ENGINEERING / CONTINUOUS IMPROVEMENT</text>
+<path d="M1010 365H1580" stroke="url(#tealLine)" stroke-width="1"/>
 </svg>
