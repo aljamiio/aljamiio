@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Jami's developer signal network</title>
+  <desc id="desc">A custom animated circuit network in charcoal and deep teal, representing ideas moving through code, debugging and iteration.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#205A5E" stop-opacity=".08"/>
+      <stop offset=".5" stop-color="#45A6A0" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#205A5E" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#63C7BD" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#63C7BD" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1200" height="180" rx="14" fill="#080B0B"/>
+  <path d="M0 90H1200" stroke="#163638" stroke-width="1" opacity=".45"/>
+  <g fill="none" stroke="#205A5E" stroke-width="1.4" opacity=".72">
+    <path d="M0 42H180L220 82H410"/>
+    <path d="M0 138H180L220 98H410"/>
+    <path d="M1200 42H1020L980 82H790"/>
+    <path d="M1200 138H1020L980 98H790"/>
+    <path d="M300 0V28L350 78H410"/>
+    <path d="M900 0V28L850 78H790"/>
+    <path d="M300 180V152L350 102H410"/>
+    <path d="M900 180V152L850 102H790"/>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 12">
+    <path d="M0 42H180L220 82H470"/>
+    <path d="M0 138H180L220 98H470"/>
+    <path d="M1200 42H1020L980 82H730"/>
+    <path d="M1200 138H1020L980 98H730"/>
+  </g>
+  <g fill="#63C7BD">
+    <circle cx="180" cy="42" r="3"/><circle cx="180" cy="138" r="3"/>
+    <circle cx="1020" cy="42" r="3"/><circle cx="1020" cy="138" r="3"/>
+    <circle cx="300" cy="28" r="3"/><circle cx="900" cy="28" r="3"/>
+    <circle cx="300" cy="152" r="3"/><circle cx="900" cy="152" r="3"/>
+  </g>
+  <g>
+    <circle cx="600" cy="90" r="72" fill="url(#glow)"/>
+    <rect x="455" y="48" width="290" height="84" rx="12" fill="#0C1515" stroke="#28696A" stroke-width="1.2"/>
+    <path d="M455 67H745" stroke="#205A5E" opacity=".65"/>
+    <circle cx="474" cy="58" r="3" fill="#397F7E"/>
+    <circle cx="486" cy="58" r="3" fill="#397F7E" opacity=".7"/>
+    <circle cx="498" cy="58" r="3" fill="#397F7E" opacity=".45"/>
+    <text x="600" y="91" text-anchor="middle" fill="#E7F2F0" font-family="monospace" font-size="17" letter-spacing="2">BUILD<tspan fill="#63C7BD"> / </tspan>DEBUG<tspan fill="#63C7BD"> / </tspan>ITERATE</text>
+    <text x="600" y="112" text-anchor="middle" fill="#6F9996" font-family="monospace" font-size="9" letter-spacing="3">A CONTINUOUS ENGINEERING LOOP</text>
+    <rect x="600" y="77" width="2" height="19" fill="#63C7BD" opacity=".9">
+      <animate attributeName="opacity" values="1;.15;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g fill="#8BE0D5" filter="url(#soft)" opacity=".8">
+    <circle r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M0 42H180L220 82H455"/></circle>
+    <circle r="5"><animateMotion dur="6.2s" repeatCount="indefinite" path="M1200 138H1020L980 98H745"/></circle>
+    <circle r="4"><animateMotion dur="5.7s" repeatCount="indefinite" path="M0 138H180L220 98H455"/></circle>
+    <circle r="4"><animateMotion dur="6.8s" repeatCount="indefinite" path="M1200 42H1020L980 82H745"/></circle>
+  </g>
+  <g fill="#63C7BD">
+    <circle r="2.4"><animateMotion dur="5s" repeatCount="indefinite" path="M0 42H180L220 82H455"/></circle>
+    <circle r="2.4"><animateMotion dur="6.2s" repeatCount="indefinite" path="M1200 138H1020L980 98H745"/></circle>
+    <circle r="2"><animateMotion dur="5.7s" repeatCount="indefinite" path="M0 138H180L220 98H455"/></circle>
+    <circle r="2"><animateMotion dur="6.8s" repeatCount="indefinite" path="M1200 42H1020L980 82H745"/></circle>
+  </g>
+  <path d="M0 170H1200" stroke="#205A5E" opacity=".4"/>
+</svg>
