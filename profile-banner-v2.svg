@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-<title id="title">Md. Jubayer Al Jami — Software Engineer Banner</title>
-<desc id="desc">A premium dark technology banner with teal accents, developer typography, abstract circuit details and a subtle animated code panel. No portrait or photograph.</desc>
+<title id="title">Md. Jubayer Al Jami — Full-Stack Web Developer | Backend-Focused Software Engineer | Final-Year CSE Student Banner</title>
+<desc id="desc">A professional dark and teal animated developer banner identifying Md. Jubayer Al Jami as a Full-Stack Web Developer, Backend-Focused Software Engineer and Final-Year CSE Student. No portrait or photograph.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050808"/><stop offset=".55" stop-color="#0A1112"/><stop offset="1" stop-color="#102526"/></linearGradient>
   <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#205A5E"/><stop offset=".52" stop-color="#69B8B1"/><stop offset="1" stop-color="#B1E5DE"/></linearGradient>
@@ -24,9 +24,9 @@
   <text x="120" y="190" fill="#8BD7D0" opacity=".72" filter="url(#glowText)" font-size="65" font-weight="750" letter-spacing="-2">Md. Jubayer Al Jami<animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></text>
   <text x="120" y="190" fill="#F2F6F5" font-size="65" font-weight="750" letter-spacing="-2">Md. Jubayer Al Jami</text>
   <rect x="124" y="218" width="188" height="3" rx="1.5" fill="#205A5E" opacity=".45"/><rect x="124" y="217" width="78" height="5" rx="2.5" fill="url(#teal)"><animate attributeName="x" values="124;234;124" dur="2.6s" repeatCount="indefinite"/><animate attributeName="width" values="78;108;78" dur="2.6s" repeatCount="indefinite"/></rect>
-  <text x="124" y="258" fill="#A5D8D3" font-size="24" font-weight="700" letter-spacing="1.1">FULL-STACK WEB DEVELOPER</text>
-  <text x="124" y="291" fill="#D0E2DF" font-size="17" font-weight="600" letter-spacing=".8">BACKEND-FOCUSED SOFTWARE ENGINEER</text>
-  <text x="124" y="319" fill="#91AAA7" font-size="14" letter-spacing="1.2">FINAL-YEAR COMPUTER SCIENCE &amp; ENGINEERING STUDENT</text>
+  <text x="124" y="258" fill="#A5D8D3" font-size="24" font-weight="700" letter-spacing=".5">Full-Stack Web Developer<animate attributeName="fill" values="#A5D8D3;#D5F4EF;#A5D8D3" dur="4.2s" repeatCount="indefinite"/></text>
+  <text x="124" y="291" fill="#D0E2DF" font-size="17" font-weight="600" letter-spacing=".25">Backend-Focused Software Engineer</text>
+  <text x="124" y="319" fill="#91AAA7" font-size="15" font-weight="500" letter-spacing=".7">Final-Year CSE Student</text>
   <g transform="translate(124 345)">
     <rect width="145" height="30" rx="15" fill="#153638" stroke="#367A79" stroke-opacity=".75"/>
     <circle cx="16" cy="15" r="4" fill="#8AD9D1"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
