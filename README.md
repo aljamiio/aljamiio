@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aljamiio/aljamiio/main/profile-banner.svg?v=2" width="100%" alt="Md. Jubayer Al Jami — Aspiring Software Engineer" />
+<img src="https://raw.githubusercontent.com/aljamiio/aljamiio/main/profile-banner.svg?v=3" width="100%" alt="Md. Jubayer Al Jami — Aspiring Software Engineer" />
 
 <br/>
 
