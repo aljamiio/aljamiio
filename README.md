@@ -135,6 +135,10 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
   <img src="./assets/profile-cards/contributions.light.svg" width="100%" alt="Contribution calendar and streak overview" />
 </picture>
 
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=aljamiio&theme=transparent&hide_border=true&background=080B0B&ring=327B7D&fire=327B7D&currStreakLabel=327B7D&sideLabels=F0F4F4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAEAD" alt="GitHub contribution streak — current streak, longest streak and total contributions" width="100%"/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/momentum.dark.svg" />
   <img src="./assets/profile-cards/momentum.light.svg" width="100%" alt="Contribution momentum over the past twelve months" />
