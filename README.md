@@ -112,16 +112,17 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 
 <div align="center">
 
-<a href="https://github.com/aljamiio">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aljamiio&show_icons=true&hide_border=true&bg_color=080B0B&title_color=327B7D&text_color=F0F4F4&icon_color=327B7D&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/aljamiio">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aljamiio&layout=compact&hide_border=true&bg_color=080B0B&title_color=327B7D&text_color=F0F4F4" alt="Top languages"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg" />
+  <img src="./assets/profile-cards/overview.light.svg" width="100%" alt="GitHub overview statistics — commits, repositories and activity" />
+</picture>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=aljamiio&theme=transparent&hide_border=true&background=080B0B&ring=327B7D&fire=327B7D&currStreakLabel=327B7D&sideLabels=F0F4F4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAEAD" alt="GitHub contribution streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg" />
+  <img src="./assets/profile-cards/languages.light.svg" width="100%" alt="Programming language statistics across public repositories" />
+</picture>
 
 </div>
 
