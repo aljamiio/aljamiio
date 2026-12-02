@@ -108,6 +108,12 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 
 <div align="center"><img src="./assets/code-network.svg" width="100%" alt="Animated connected code network"/></div>
 
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=aljamiio&theme=transparent&hide_border=true&background=080B0B&ring=327B7D&fire=327B7D&currStreakLabel=327B7D&sideLabels=F0F4F4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAEAD" alt="GitHub contribution streak — current streak, longest streak and total contributions" width="72%"/>
+
+</div>
+
 ## ◈ GitHub Analytics
 
 <div align="center">
@@ -137,7 +143,7 @@ Explore [all repositories](https://github.com/aljamiio?tab=repositories) for cou
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=aljamiio&theme=transparent&hide_border=true&background=080B0B&ring=327B7D&fire=327B7D&currStreakLabel=327B7D&sideLabels=F0F4F4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAEAD" alt="GitHub contribution streak — current streak, longest streak and total contributions" width="100%"/>
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/momentum.dark.svg" />
